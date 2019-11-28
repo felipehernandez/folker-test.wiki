@@ -1,0 +1,2 @@
+Due to the big extensive amount of tools available in the market focus on interacting with systems in a particular way, it requires quite an effort to test a system if this one uses several protocols or interactions. 
+The aim of this tool is to unify all those possible interactions under a common descriptive definition.
