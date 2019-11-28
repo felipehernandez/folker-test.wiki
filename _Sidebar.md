@@ -1,3 +1,0 @@
-Home
-Introduction
-Structure
