@@ -20,5 +20,7 @@ stages:
 ```
 
 We identify a test by a **name** and an (optional) **description**. 
+
 The field **parallel** will determine if this test can be executed in parallel with other ones or if it should be ran in isolation. This is mainly to avoid race condition or data corruption when running multiple tests.
+
 Each test will have a list of **stages** that will be executed sequentially.
